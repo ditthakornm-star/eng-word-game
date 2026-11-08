@@ -15,6 +15,7 @@ soundButton.onclick = () => {
   soundButton.textContent = window.soundEnabled ? '🔊 เสียงเปิด' : '🔇 เสียงปิด';
   soundButton.setAttribute('aria-pressed', String(window.soundEnabled));
   if (!window.soundEnabled) {
+    window.stopEnglishAudio?.();
     window.speechSynthesis?.cancel();
     window.currentUiAudio?.pause();
     document.querySelectorAll('audio').forEach(a => a.pause());
