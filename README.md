@@ -2,6 +2,8 @@
 
 เว็บรวมแบบฝึกหัดสำหรับเด็ก ป.1 เล่นผ่าน GitHub Pages ได้เลย
 
+- อังกฤษ ชุดสอบ 1–2 ธ.ค. 2569: https://ditthakornm-star.github.io/eng-word-game/week-dec-1/
+
 - อังกฤษ ชุดใหม่ 13 พ.ย. 2569: https://ditthakornm-star.github.io/eng-word-game/week-nov-13/
 
 - อังกฤษ ชุดวันที่ 9–10 พ.ย. 2569 เลือกรวมหรือแยกวัน: https://ditthakornm-star.github.io/eng-word-game/week-nov-9/
